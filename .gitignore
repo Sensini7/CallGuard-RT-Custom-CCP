@@ -1,0 +1,5 @@
+node_modules/*
+callguard-rt.md
+.env
+callguard-ccp.zip
+.env.example
